@@ -8,9 +8,9 @@ CMakeList.txt is added and maintained by [jgeudens](https://github.com/jgeudens/
 
 ## License
 
-QCustomPlot is Copyright (C) 2011-2022 Emanuel Eichhammer and licensed under the [GNU General Public License v3.0 or later](LICENSE). Commercial licenses are available from https://www.qcustomplot.com/.
+QCustomPlot is Copyright (C) 2011-2026 Emanuel Eichhammer and licensed under the [GNU General Public License v3.0 or later](LICENSE). Commercial licenses are available from https://www.qcustomplot.com/.
 
-`qcustomplot/qcustomplot.cpp` includes Qt 6.8 compatibility patches ported from Wireshark (also GPL). The build files, test app and CI configuration in this repo are licensed under GPL-3.0-or-later as well.
+The QCustomPlot sources are unmodified since v2.1.2; earlier versions in this repo carried Qt 6 compatibility patches. The build files, test app and CI configuration in this repo are licensed under GPL-3.0-or-later as well.
 
 ## Links
 
